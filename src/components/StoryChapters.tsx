@@ -109,7 +109,7 @@ export default function StoryChapters() {
           <canvas ref={canvas} role="img" aria-label="3D model of the Golden Chai Dhaba cart" className="absolute inset-0 h-full w-full cursor-grab touch-pan-y active:cursor-grabbing" />
         )}
 
-        <div className="pointer-events-none absolute inset-x-3 bottom-[5.5rem] lg:inset-y-0 lg:left-[max(2rem,calc(50%-36rem))] lg:right-auto lg:flex lg:w-[26rem] lg:items-center">
+        <div className="pointer-events-none absolute inset-x-3 bottom-[5.75rem] lg:inset-y-0 lg:left-[max(2rem,calc(50%-36rem))] lg:right-auto lg:flex lg:w-[26rem] lg:items-center">
           <AnimatePresence mode="wait">
             <motion.article key={active} initial={{ opacity: 0, y: 30, rotateX: -18 }} animate={{ opacity: 1, y: 0, rotateX: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.35 }} style={{ transformPerspective: 900 }} className="paper pointer-events-auto mx-auto w-full max-w-md space-y-2.5 p-4 lg:space-y-4 lg:p-8">
               <p className="font-mono text-xs tabular-nums text-brassdark">{chapter.time}</p>

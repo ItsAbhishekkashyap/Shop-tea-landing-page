@@ -14,6 +14,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.URL ?? "http://localhost:3000"),
   title,
   description,
+  keywords: [
+    "Golden Chai Dhaba",
+    "wedding chai cart Basti",
+    "live chai counter Basti",
+    "baraat chai stall Basti",
+    "Fuhara Chauraha tea shop",
+    "kulhad chai catering Basti",
+  ],
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

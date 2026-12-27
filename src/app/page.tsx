@@ -1,8 +1,9 @@
+import BookingExperience from "@/components/BookingExperience";
 import HeroCart from "@/components/HeroCart";
+import LocationAndFaq from "@/components/LocationAndFaq";
 import MenuShowcase from "@/components/MenuShowcase";
 import SiteChrome from "@/components/SiteChrome";
 import StoryChapters from "@/components/StoryChapters";
-import WeddingCalculator from "@/components/WeddingCalculator";
 
 export default function Page() {
   return (
@@ -11,7 +12,8 @@ export default function Page() {
         <HeroCart />
         <StoryChapters />
         <MenuShowcase />
-        <WeddingCalculator />
+        <BookingExperience />
+        <LocationAndFaq />
       </main>
     </SiteChrome>
   );
