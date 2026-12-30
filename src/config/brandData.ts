@@ -5,6 +5,8 @@ export const brand = {
   address: "Fuhara Chauraha, Malviya Road, Basti, Uttar Pradesh 272001",
   phone: "+917080666501",
   phoneDisplay: "+91 70806 66501",
+  whatsapp: "+919208294050",
+  whatsappDisplay: "+91 92082 94050",
   hours: "5:00 AM – 10:00 PM",
   openHour: 5,
   closeHour: 22,
@@ -27,7 +29,7 @@ export const brand = {
 };
 
 export const whatsappLink = (message: string) =>
-  `https://wa.me/${brand.phone.slice(1)}?text=${encodeURIComponent(message)}`;
+  `https://wa.me/${brand.whatsapp.slice(1)}?text=${encodeURIComponent(message)}`;
 
 const photo = (name: string, w: number, h: number, alt: string) => ({
   src: `/images/${name}.webp`,
